@@ -44,4 +44,4 @@ gradle-app.setting
 .import/
 export_presets.cfg
 android/
-GodotFirebaseAnalytics/libs/
+GodotFirebaseCoudMessaging/libs/
