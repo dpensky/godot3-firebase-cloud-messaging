@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+        <!-- Plugin registration (same style as Analytics) -->
+        <meta-data
+            android:name="org.godotengine.plugin.v1.FirebaseMessaging"
+            android:value="com.dpensky.firebasemessaging.GodotFirebaseMessaging" />
+
+        <!-- FCM Service -->
+        <service
+            android:name=".GodotFCMService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+    </application>
+</manifest>
